@@ -1,0 +1,29 @@
+{
+  "tile_px": 64,
+  "layout": [
+    [
+      "Forest",
+      "Forest",
+      "River",
+      "Residential"
+    ],
+    [
+      "Forest",
+      "River",
+      "Residential",
+      "Residential"
+    ],
+    [
+      "River",
+      "AnnualCrop",
+      "AnnualCrop",
+      "Industrial"
+    ],
+    [
+      "SeaLake",
+      "SeaLake",
+      "AnnualCrop",
+      "Highway"
+    ]
+  ]
+}

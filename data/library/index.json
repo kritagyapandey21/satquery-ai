@@ -1,0 +1,83 @@
+{
+  "description": "Offline SatQuery sample imagery library",
+  "items": [
+    {
+      "id": "flood-optical-20261123",
+      "name": "Flood optical sample",
+      "bbox": [
+        78.0,
+        22.936,
+        78.064,
+        23.0
+      ],
+      "date": "2026-11-23",
+      "sensor": "OPTICAL",
+      "path": "samples/flood_optical_20261123.tif"
+    },
+    {
+      "id": "flood-sar-20261123",
+      "name": "Flood SAR sample",
+      "bbox": [
+        78.0,
+        22.936,
+        78.064,
+        23.0
+      ],
+      "date": "2026-11-23",
+      "sensor": "SAR",
+      "path": "samples/flood_sar_20261123.tif"
+    },
+    {
+      "id": "urban-before-20240115",
+      "name": "Urban before sample",
+      "bbox": [
+        78.0,
+        22.936,
+        78.064,
+        23.0
+      ],
+      "date": "2024-01-15",
+      "sensor": "OPTICAL",
+      "path": "samples/urban_before_20240115.tif"
+    },
+    {
+      "id": "urban-after-20261115",
+      "name": "Urban after sample",
+      "bbox": [
+        78.0,
+        22.936,
+        78.064,
+        23.0
+      ],
+      "date": "2026-11-15",
+      "sensor": "OPTICAL",
+      "path": "samples/urban_after_20261115.tif"
+    },
+    {
+      "id": "cloudy-optical-20261123",
+      "name": "Cloudy optical sample",
+      "bbox": [
+        78.0,
+        22.936,
+        78.064,
+        23.0
+      ],
+      "date": "2026-11-23",
+      "sensor": "OPTICAL",
+      "path": "samples/cloudy_optical_20261123.tif"
+    },
+    {
+      "id": "real-mosaic-s2",
+      "name": "Real Sentinel-2 mosaic (EuroSAT test tiles)",
+      "bbox": [
+        78.0,
+        22.977,
+        78.023,
+        23.0
+      ],
+      "date": null,
+      "sensor": "OPTICAL",
+      "path": "samples/real_mosaic_s2.tif"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "satquery-ai"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.30",
+  "rasterio>=1.4",
+  "numpy>=1.26",
+  "scikit-image>=0.24",
+  "Pillow>=10",
+  "pydantic>=2",
+  "reportlab>=4",
+  "python-multipart>=0.0.20",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "httpx>=0.27"]
+# Trained models (install torch CPU wheels from download.pytorch.org/whl/cpu)
+ml = ["torch>=2.3", "torchvision>=0.18"]
+qwen = ["torch>=2.3", "transformers>=4.49", "peft>=0.14", "accelerate>=1.2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

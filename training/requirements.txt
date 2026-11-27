@@ -1,0 +1,18 @@
+# Local CPU training (EuroSAT land-cover classifier + Sen1Floods11 SAR U-Net).
+# Install CPU wheels with:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+torch>=2.3
+torchvision>=0.18
+rasterio>=1.4
+scikit-image>=0.24
+numpy>=1.26
+Pillow>=10
+
+# BigEarthNet.txt subset building (CPU)
+polars>=1.0
+
+# Qwen2-VL LoRA (GPU notebook: training/qwen/SatQuery_Qwen2VL_LoRA_Kaggle.ipynb)
+transformers>=4.49
+peft>=0.14
+accelerate>=1.2
+tqdm

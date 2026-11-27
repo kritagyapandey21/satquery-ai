@@ -1,0 +1,47 @@
+{
+  "source": "Transcribed from the Colab notebook output (eval_bench.py --compare and training_info.json) on 2026-11-27. The original JSON/prediction files and the adapter were lost when Colab reclaimed the T4 runtime.",
+  "base_model": "Qwen/Qwen2-VL-2B-Instruct",
+  "training": {
+    "gpu": "Tesla T4 (Colab free tier)",
+    "train_samples": 12368,
+    "steps": 773,
+    "seconds_per_step": 11.95,
+    "training_minutes": 154.0,
+    "lora": {"rank": 16, "alpha": 32, "targets": ["q_proj", "k_proj", "v_proj", "o_proj"]},
+    "lr": 1e-4, "batch_size": 4, "grad_accum": 4, "precision": "fp16", "seed": 42,
+    "train_loss_by_step": [[10, 2.1], [90, 0.71], [170, 0.565], [250, 0.517], [330, 0.55], [410, 0.563], [490, 0.411], [570, 0.387], [650, 0.498], [730, 0.431]],
+    "val_loss_by_step": [[250, 0.593], [500, 0.527], [750, 0.512], [773, 0.512]],
+    "data_notes": "8,000-patch BigEarthNet.txt subset; 86,380 train samples available (S1 images for 5,182 of 9,582 patches); bounding-box rows not trained."
+  },
+  "bench_eval": {
+    "samples": {"vqa": 2000, "caption": 200, "box": 300, "seed": 42},
+    "accuracy_untuned_vs_lora": {
+      "vqa_all": [0.417, 0.483],
+      "binary": [0.535, 0.631],
+      "binary/adjacency": [0.543, 0.591],
+      "binary/area": [0.536, 0.684],
+      "binary/count": [0.476, 0.745],
+      "binary/presence": [0.576, 0.552],
+      "binary@optical": [0.535, 0.638],
+      "binary@sar": [0.536, 0.616],
+      "mcq": [0.277, 0.308],
+      "mcq/adjacency": [0.381, 0.324],
+      "mcq/area": [0.229, 0.177],
+      "mcq/climate zone": [0.349, 0.309],
+      "mcq/count": [0.258, 0.419],
+      "mcq/country": [0.288, 0.491],
+      "mcq/presence": [0.279, 0.393],
+      "mcq/relative pos": [0.110, 0.150],
+      "mcq/season": [0.200, 0.245],
+      "mcq@optical": [0.288, 0.320],
+      "mcq@sar": [0.254, 0.282],
+      "bounding_box_acc_iou0.5": [0.003, 0.010],
+      "bounding_box/point": [0.000, 0.000],
+      "bounding_box/reference": [0.008, 0.023],
+      "bounding_box@optical": [0.000, 0.005],
+      "bounding_box@sar": [0.010, 0.020]
+    },
+    "captioning_untuned_vs_lora": {"bleu4": [0.008, 0.272], "cider_d": [0.006, 0.249]},
+    "bounding_box_mean_iou_untuned_vs_lora": [0.045, 0.031]
+  }
+}

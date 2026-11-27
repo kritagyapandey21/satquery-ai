@@ -1,0 +1,177 @@
+{
+  "task": "SAR water segmentation",
+  "dataset": "Sen1Floods11 hand-labelled (Bonafilia et al. 2020), official splits",
+  "seed": 42,
+  "split_sizes": {
+    "train": 252,
+    "valid": 89,
+    "test": 90,
+    "bolivia": 15
+  },
+  "hyperparameters": {
+    "epochs": 12,
+    "crop": 256,
+    "crops_per_chip": 2,
+    "batch_size": 8,
+    "lr": 0.002,
+    "loss": "masked BCE (pos_weight) + Dice",
+    "vh_dropout": 0.25,
+    "parameters": 1942577
+  },
+  "training_minutes": 87.1,
+  "hardware": "CPU only",
+  "results": {
+    "valid": {
+      "otsu_baseline": {
+        "water_iou": 0.1875,
+        "water_f1": 0.3158,
+        "precision": 0.2025,
+        "recall": 0.7169,
+        "pixel_accuracy": 0.6582,
+        "valid_pixels": 20274154
+      },
+      "unet_vv_vh": {
+        "water_iou": 0.6072,
+        "water_f1": 0.7556,
+        "precision": 0.7209,
+        "recall": 0.7938,
+        "pixel_accuracy": 0.9435,
+        "valid_pixels": 20274154
+      },
+      "unet_vv_only": {
+        "water_iou": 0.503,
+        "water_f1": 0.6694,
+        "precision": 0.6327,
+        "recall": 0.7105,
+        "pixel_accuracy": 0.9228,
+        "valid_pixels": 20274154
+      }
+    },
+    "test": {
+      "otsu_baseline": {
+        "water_iou": 0.2114,
+        "water_f1": 0.349,
+        "precision": 0.2296,
+        "recall": 0.7271,
+        "pixel_accuracy": 0.6662,
+        "valid_pixels": 20443959
+      },
+      "unet_vv_vh": {
+        "water_iou": 0.6266,
+        "water_f1": 0.7705,
+        "precision": 0.7335,
+        "recall": 0.8114,
+        "pixel_accuracy": 0.9405,
+        "valid_pixels": 20443959
+      },
+      "unet_vv_only": {
+        "water_iou": 0.4899,
+        "water_f1": 0.6576,
+        "precision": 0.6341,
+        "recall": 0.683,
+        "pixel_accuracy": 0.9125,
+        "valid_pixels": 20443959
+      }
+    },
+    "bolivia_heldout_region": {
+      "otsu_baseline": {
+        "water_iou": 0.3502,
+        "water_f1": 0.5188,
+        "precision": 0.3782,
+        "recall": 0.8255,
+        "pixel_accuracy": 0.755,
+        "valid_pixels": 2824434
+      },
+      "unet_vv_vh": {
+        "water_iou": 0.6893,
+        "water_f1": 0.8161,
+        "precision": 0.8414,
+        "recall": 0.7922,
+        "pixel_accuracy": 0.9429,
+        "valid_pixels": 2824434
+      },
+      "unet_vv_only": {
+        "water_iou": 0.6907,
+        "water_f1": 0.8171,
+        "precision": 0.8191,
+        "recall": 0.815,
+        "pixel_accuracy": 0.9416,
+        "valid_pixels": 2824434
+      }
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.562,
+      "val_water_iou": 0.3944,
+      "seconds": 547.5
+    },
+    {
+      "epoch": 2,
+      "loss": 1.3626,
+      "val_water_iou": 0.394,
+      "seconds": 436.9
+    },
+    {
+      "epoch": 3,
+      "loss": 1.2769,
+      "val_water_iou": 0.4432,
+      "seconds": 539.3
+    },
+    {
+      "epoch": 4,
+      "loss": 1.2371,
+      "val_water_iou": 0.5257,
+      "seconds": 388.0
+    },
+    {
+      "epoch": 5,
+      "loss": 1.1859,
+      "val_water_iou": 0.5039,
+      "seconds": 385.2
+    },
+    {
+      "epoch": 6,
+      "loss": 1.1014,
+      "val_water_iou": 0.5233,
+      "seconds": 221.9
+    },
+    {
+      "epoch": 7,
+      "loss": 1.1317,
+      "val_water_iou": 0.5283,
+      "seconds": 207.2
+    },
+    {
+      "epoch": 8,
+      "loss": 1.0797,
+      "val_water_iou": 0.5909,
+      "seconds": 225.8
+    },
+    {
+      "epoch": 9,
+      "loss": 1.0882,
+      "val_water_iou": 0.5708,
+      "seconds": 541.3
+    },
+    {
+      "epoch": 10,
+      "loss": 1.0604,
+      "val_water_iou": 0.5967,
+      "seconds": 382.4
+    },
+    {
+      "epoch": 11,
+      "loss": 1.0324,
+      "val_water_iou": 0.6072,
+      "seconds": 525.0
+    },
+    {
+      "epoch": 12,
+      "loss": 1.0334,
+      "val_water_iou": 0.5954,
+      "seconds": 511.3
+    }
+  ]
+}

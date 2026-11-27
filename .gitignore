@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+data/uploads/*
+!data/uploads/.gitkeep
+data/traces/*
+!data/traces/.gitkeep
+data/outputs/*
+!data/outputs/.gitkeep
+data/satquery.db
+.env
+# Training data (re-download with the scripts in training/)
+datasets/
+work/
+training/*.log
+frontend/node_modules/
+
+# Build output and local notes
+frontend/dist/
+*.tsbuildinfo
+*Project Report and Build Plan.pdf
+*.egg-info/
+.claude/

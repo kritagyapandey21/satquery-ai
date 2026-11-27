@@ -1,0 +1,32 @@
+{
+  "name": "satquery-ai",
+  "private": true,
+  "version": "0.4.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@types/leaflet": "^1.9.22",
+    "@vitejs/plugin-react": "latest",
+    "d3-geo": "^3.1.1",
+    "leaflet": "^1.9.4",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-leaflet": "^5.0.0",
+    "three": "^0.170.0",
+    "topojson-client": "^3.1.0",
+    "typescript": "latest",
+    "vite": "latest",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "@types/d3-geo": "^3.1.0",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@types/three": "^0.170.0",
+    "@types/topojson-client": "^3.1.5"
+  }
+}
